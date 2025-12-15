@@ -1,0 +1,10 @@
+D:\kpp\kpp14_dod17\bin\Debug\kpp14_dod17.exe.config
+D:\kpp\kpp14_dod17\bin\Debug\kpp14_dod17.exe
+D:\kpp\kpp14_dod17\bin\Debug\kpp14_dod17.pdb
+D:\kpp\kpp14_dod17\obj\Debug\kpp14_dod17.csproj.AssemblyReference.cache
+D:\kpp\kpp14_dod17\obj\Debug\kpp14_dod17.Properties.Resources.resources
+D:\kpp\kpp14_dod17\obj\Debug\kpp14_dod17.csproj.GenerateResource.cache
+D:\kpp\kpp14_dod17\obj\Debug\kpp14_dod17.csproj.CoreCompileInputs.cache
+D:\kpp\kpp14_dod17\obj\Debug\kpp14_dod17.exe
+D:\kpp\kpp14_dod17\obj\Debug\kpp14_dod17.pdb
+D:\kpp\kpp14_dod17\obj\Debug\kpp14_dod17.exe.config
